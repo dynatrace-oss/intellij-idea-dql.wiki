@@ -11,7 +11,7 @@ you expect to be working with an example DQL query included.
 Because the local execution does not have any access to the DQL engine on your tenant, not every inspection can be
 implemented (like the correct value type stored in a field), and some inspections were just not yet implemented.
 
-To show all problems, you can enable _live validations_ in IDE's settings:
+To show all problems, you can enable *live validations* in IDE's settings:
 `File -> Settings -> Tools -> Dynatrace Query Language`. Before it starts working, you need to configure
 a connection to your Dynatrace Tenant.
 
@@ -40,8 +40,8 @@ The first step is to verify that the query produces a result in Dynatrace Notebo
 produce any data (or your user does not have permission to fetch it).
 
 If you can see the result in the Notebook, but not inside the plugin execution, please verify if the time range for the
-query is the same (using either `from`/`to` in the data source command or via the _Default timeframe start/end_ option
-in the Run Configuration for the file). You can check which time range was used in the _Show query metadata_ button
+query is the same (using either `from`/`to` in the data source command or via the *Default timeframe start/end* option
+in the Run Configuration for the file). You can check which time range was used in the *Show query metadata* button
 in the result's panel header.
 
 If the time range is correct, then most probably your token is missing required permission to access this sort of data.
@@ -72,7 +72,7 @@ the Monaco injections and leave the rest to the DQL while providing the proper s
 you to validate the code as well.
 
 The templating engine must be provided by another JetBrains plugin, like
-[Go template](https://plugins.jetbrains.com/plugin/10581-go-template). It allows you to register your own _File Type_
+[Go template](https://plugins.jetbrains.com/plugin/10581-go-template). It allows you to register your own *File Type*
 (in `File -> Settings -> Editor -> File Types -> Go template files`) and map a specific file extension to the original
 language (works with JSON too).
 

@@ -28,11 +28,11 @@ dedicated [installation guide](./Installation-and-configuration).
 Because the supported features differ between supported languages, you can find the usage details in dedicated
 subpages:
 
-- [Dynatrace Query Language (DQL)](./DQL)
-- [Dynatrace Pattern Language (DPL)](./DPL)
-- [Expressions DQL (EDQL)](./eDQL) - smaller subset of DQL files, allowing to specify only expressions without the
-  DQL
-  command context
+*   [Dynatrace Query Language (DQL)](./DQL)
+*   [Dynatrace Pattern Language (DPL)](./DPL)
+*   [Expressions DQL (EDQL)](./eDQL) - smaller subset of DQL files, allowing to specify only expressions without the
+    DQL
+    command context
 
 ## Frequently Asked Questions (FAQ)
 

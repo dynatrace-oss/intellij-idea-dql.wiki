@@ -33,13 +33,13 @@ see which values belong to which parameter.
 Depending on the context of the DQL query, the completion contributor will show you available
 options. It works with:
 
-- **DQL Commands**, with distinction for query-starting commands and operations on the data set.
-- **Statement parameters**, with automatically fulfilling their default values.
-- **DQL fields** — You'll see all fields used in the query, and if the field's value was overwritten.
-  It will also show the value within the completion tooltip.
-- **DQL functions and their parameters**, with automatically filtering out functions that do not provide a proper
-  return value for the current context.
-- **DQL subqueries**, for commands offering to join functionality.
+*   **DQL Commands**, with distinction for query-starting commands and operations on the data set.
+*   **Statement parameters**, with automatically fulfilling their default values.
+*   **DQL fields** — You'll see all fields used in the query, and if the field's value was overwritten.
+    It will also show the value within the completion tooltip.
+*   **DQL functions and their parameters**, with automatically filtering out functions that do not provide a proper
+    return value for the current context.
+*   **DQL subqueries**, for commands offering to join functionality.
 
 After enabling the connection to a Dynatrace tenant, the plugin can also fetch the list of available fields and data
 objects from Grail. This feature can be toggled via the `Settings` > `Tools` > `Dynatrace Query Language` ->
@@ -102,12 +102,12 @@ in a single place, while still being able to override them in subdirectories.
 The `dql-variables.json` file should contain a JSON object, where the keys are variable names (without the `$` sign),
 and the values are the placeholders to be used in the DQL query:
 
-- strings will be injected as DQL strings
-- numbers will be injected as DQL numbers
-- booleans will be injected as DQL booleans
-- `null` values will be injected as DQL `null` values
-- arrays will be converted to the DQL `array` command, supporting nested objects
-- objects will be converted to the DQL `record` command, supporting nested objects
+*   strings will be injected as DQL strings
+*   numbers will be injected as DQL numbers
+*   booleans will be injected as DQL booleans
+*   `null` values will be injected as DQL `null` values
+*   arrays will be converted to the DQL `array` command, supporting nested objects
+*   objects will be converted to the DQL `record` command, supporting nested objects
 
 In some cases, you might want to inject a DQL fragment as-is, without any quoting or conversion. For such cases, you can
 specify a JSON object with a `$type: dql` and `dql: INJECTED_DQL_FRAGMENT` properties. See the example below for
@@ -194,11 +194,11 @@ You can select the Dynatrace tenant that should be used and provide additional D
 
 By default, the plugin shows gutter icons for DQL queries:
 
-- **Execute DQL** — starts the execution of the DQL query in the editor. It is automatically displayed for the first
-  statement (like `fetch`), executing the whole query, and for all subqueries (like `join` commands), executing only the
-  nested query fragment.
-- **Configure DQL query** - opens the DQL query configuration toolbar for DQL queries injected into other languages,
-  allowing the user to provide the execution context.
+*   **Execute DQL** — starts the execution of the DQL query in the editor. It is automatically displayed for the first
+    statement (like `fetch`), executing the whole query, and for all subqueries (like `join` commands), executing only the
+    nested query fragment.
+*   **Configure DQL query** - opens the DQL query configuration toolbar for DQL queries injected into other languages,
+    allowing the user to provide the execution context.
 
 You can toggle gutter icons visibility by right-clicking the gutter area and selecting the `Configure Gutter Icons...`
 option and searching for the `Dynatrace Query Language` section.
