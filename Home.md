@@ -30,8 +30,9 @@ subpages:
 
 *   [Dynatrace Query Language (DQL)](./DQL)
 *   [Dynatrace Pattern Language (DPL)](./DPL)
-*   [Expressions DQL](./DQL_Expression) - smaller subset of DQL files, allowing to specify only expressions
+*   [Expressions DQL](./DQL-Expression) - smaller subset of DQL files, allowing to specify only expressions
     without the DQL command context
+*   [DQL Part](./DQL-Part) - smaller parts of the DQL queries, useful for dynamic DQL generators
 
 ## Frequently Asked Questions (FAQ)
 
